@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T19:05:55.351Z",
+  "actualizado": "2026-11-29T00:47:31.748Z",
   "items": [
     {
       "id": "8jX-zFfEdJw",
@@ -11,19 +11,25 @@
       "id": "aXe1qNnuAdk",
       "titulo": "Abelardo bromea con Restrepo: ¡el vicepresidente ya no usa medias en el Caribe!",
       "canal": "Canta Vallenato",
-      "fecha": "hace 14 h"
+      "fecha": "hace 20 h"
     },
     {
-      "id": "HppmQJbtJfc",
-      "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
+      "id": "giAB_MIrGhQ",
+      "titulo": "José Manuel Restrepo, vicepresidente electo, se reunirá con Marco Rubio",
       "canal": "RED MÁS Noticias",
-      "fecha": "hace 2 m"
+      "fecha": "hace 4 m"
     },
     {
       "id": "wgYDkvLKXYI",
       "titulo": "Habla el vicepresidente José Manuel Restrepo desde el Congreso Nacional de la Infraestructura",
       "canal": "EL TIEMPO",
       "fecha": "Transmitido hace 1 día"
+    },
+    {
+      "id": "HppmQJbtJfc",
+      "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
+      "canal": "RED MÁS Noticias",
+      "fecha": "hace 2 m"
     },
     {
       "id": "sAbO5f9NoD0",
@@ -38,6 +44,18 @@
       "fecha": "hace 2 m"
     },
     {
+      "id": "WSJnF8nWbok",
+      "titulo": "Crucial encuentro entre el vicepresidente electo colombiano, José Manuel Restrepo y Marco Rubio",
+      "canal": "NTN24",
+      "fecha": "hace 4 m"
+    },
+    {
+      "id": "FykEGzC0ayA",
+      "titulo": "\"Le paré el beso hasta que fuera mi novia\": José Manuel Restrepo | Vanessa de la Torre",
+      "canal": "Vanessa De La Torre",
+      "fecha": "hace 6 m"
+    },
+    {
       "id": "B9gJ4BFS9-E",
       "titulo": "De La Espriella presenta a José Manuel Restrepo, su vicepresidente, y lo compara con Marco Rubio",
       "canal": "Abelardo De La Espriella",
@@ -50,58 +68,10 @@
       "fecha": "hace 5 m"
     },
     {
-      "id": "FykEGzC0ayA",
-      "titulo": "\"Le paré el beso hasta que fuera mi novia\": José Manuel Restrepo | Vanessa de la Torre",
-      "canal": "Vanessa De La Torre",
+      "id": "6eHEZ3YcS8o",
+      "titulo": "Abelardo y José Manuel Restrepo muestran su química: chistes, política y confesiones en Noticias RCN",
+      "canal": "Noticias RCN",
       "fecha": "hace 6 m"
-    },
-    {
-      "id": "U9ORuQeHwfA",
-      "titulo": "Vicepresidente de Colombia habla ante la ONU en lugar del presidente",
-      "canal": "Noticias Telemundo",
-      "fecha": "Transmitido hace 2 m"
-    },
-    {
-      "id": "WSJnF8nWbok",
-      "titulo": "Crucial encuentro entre el vicepresidente electo colombiano, José Manuel Restrepo y Marco Rubio",
-      "canal": "NTN24",
-      "fecha": "hace 4 m"
-    },
-    {
-      "id": "fHC510Zq0NA",
-      "titulo": "José Manuel Restrepo, fórmula vicepresidencial de Abelardo de la Espriella en UNIMINUTO Radio",
-      "canal": "UNIMINUTO Radio",
-      "fecha": "Transmitido hace 8 m"
-    },
-    {
-      "id": "BIl3Dq6_xmE",
-      "titulo": "#EnVIVO: Entrevista vicepresidente electo José Manuel Restrepo | EL TIEMPO",
-      "canal": "EL TIEMPO",
-      "fecha": "Transmitido hace 4 m"
-    },
-    {
-      "id": "w9NLZv2-ke8",
-      "titulo": "Vicepresidente José Manuel Restrepo reduce 73 % el gasto mensual en personal de la Vicepresidencia.",
-      "canal": "Portal de Opinión",
-      "fecha": "hace 1 m"
-    },
-    {
-      "id": "d1DCZSeTqw0",
-      "titulo": "José Manuel Restrepo pasó por los micrófonos de #TenerLaRazónNoEsSuficiente.",
-      "canal": "Teleantioquia",
-      "fecha": "hace 3 m"
-    },
-    {
-      "id": "uGSqKiF82Kk",
-      "titulo": "Vicepresidente frena en seco a De la Espriella en pleno reporte",
-      "canal": "Ciudad y Región Noticias",
-      "fecha": "hace 3 m"
-    },
-    {
-      "id": "PBxGzmsx2UU",
-      "titulo": "Así fue como Abelardo De La Espriella invitó a José Manuel Restrepo #Shorts",
-      "canal": "El Primer Paso Podcast",
-      "fecha": "hace 3 m"
     },
     {
       "id": "79XBRbrR8VY",
@@ -110,16 +80,100 @@
       "fecha": "hace 2 m"
     },
     {
+      "id": "U9ORuQeHwfA",
+      "titulo": "Vicepresidente de Colombia habla ante la ONU en lugar del presidente",
+      "canal": "Noticias Telemundo",
+      "fecha": "Transmitido hace 2 m"
+    },
+    {
+      "id": "fHC510Zq0NA",
+      "titulo": "José Manuel Restrepo, fórmula vicepresidencial de Abelardo de la Espriella en UNIMINUTO Radio",
+      "canal": "UNIMINUTO Radio",
+      "fecha": "Transmitido hace 8 m"
+    },
+    {
+      "id": "gLQL8Mz0_Rc",
+      "titulo": "Protagonistas de la Patria Milagro: José Manuel Restrepo, Vicepresidente de la República de Colombia",
+      "canal": "Presidencia de la República - Colombia",
+      "fecha": "hace 2 m"
+    },
+    {
+      "id": "d1DCZSeTqw0",
+      "titulo": "José Manuel Restrepo pasó por los micrófonos de #TenerLaRazónNoEsSuficiente.",
+      "canal": "Teleantioquia",
+      "fecha": "hace 3 m"
+    },
+    {
+      "id": "BIl3Dq6_xmE",
+      "titulo": "#EnVIVO: Entrevista vicepresidente electo José Manuel Restrepo | EL TIEMPO",
+      "canal": "EL TIEMPO",
+      "fecha": "Transmitido hace 4 m"
+    },
+    {
+      "id": "IWFHQr2WUNk",
+      "titulo": "José Manuel Restrepo quebró el país y quiso hacerle trampa a la ley de garantías",
+      "canal": "Ariel Fernando Avila Martinez",
+      "fecha": "hace 5 m"
+    },
+    {
+      "id": "PBxGzmsx2UU",
+      "titulo": "Así fue como Abelardo De La Espriella invitó a José Manuel Restrepo #Shorts",
+      "canal": "El Primer Paso Podcast",
+      "fecha": "hace 3 m"
+    },
+    {
+      "id": "Gc6Xexr0Z_U",
+      "titulo": "José Manuel Restrepo revela por qué aceptó ser fórmula de Abelardo de la Espriella",
+      "canal": "Jhonny Romero - Tiempo de Calidad Podcast",
+      "fecha": "hace 6 m"
+    },
+    {
+      "id": "B-DEdyBvGjI",
+      "titulo": "José Manuel Restrepo | Desnúdate con Eva",
+      "canal": "Desnúdate con Eva",
+      "fecha": "hace 2 a"
+    },
+    {
+      "id": "zCpRU38a64A",
+      "titulo": "\"Lo oía llorar de la desesperación\": El quiebre de José Manuel Restrepo al recordar a su padre",
+      "canal": "Vanessa De La Torre",
+      "fecha": "hace 5 m"
+    },
+    {
+      "id": "CPKq0anOwn0",
+      "titulo": "¡CAOS EN CARACOL! José Manuel Restrepo DESTRUYE Preguntas Sesgadas de Periodista Izquierdista",
+      "canal": "Crisis y Poder",
+      "fecha": "hace 5 m"
+    },
+    {
       "id": "TZe66xuoFkA",
       "titulo": "Su faceta más personal: José Manuel Restrepo revela cómo ayuda a salvar parejas en crisis",
       "canal": "Acento Colombia",
       "fecha": "hace 4 m"
     },
     {
-      "id": "giAB_MIrGhQ",
-      "titulo": "José Manuel Restrepo, vicepresidente electo, se reunirá con Marco Rubio",
-      "canal": "RED MÁS Noticias",
-      "fecha": "hace 4 m"
+      "id": "SwsdVK8vY2w",
+      "titulo": "Entrevista con José Manuel Restrepo, fórmula vicepresidencial del candidato Abelardo De la Espriella",
+      "canal": "EL HERALDO",
+      "fecha": "hace 5 m"
+    },
+    {
+      "id": "yv-lv9c_28k",
+      "titulo": "Colombia busca $41.000 millones de dólares en Nueva York: Habla el vicepresidente Restrepo",
+      "canal": "Canal 1",
+      "fecha": "hace 11 días"
+    },
+    {
+      "id": "w9NLZv2-ke8",
+      "titulo": "Vicepresidente José Manuel Restrepo reduce 73 % el gasto mensual en personal de la Vicepresidencia.",
+      "canal": "Portal de Opinión",
+      "fecha": "hace 1 m"
+    },
+    {
+      "id": "uGSqKiF82Kk",
+      "titulo": "Vicepresidente frena en seco a De la Espriella en pleno reporte",
+      "canal": "Ciudad y Región Noticias",
+      "fecha": "hace 3 m"
     },
     {
       "id": "jEFTmhCcNlU",
@@ -134,12 +188,6 @@
       "fecha": "hace 9 días"
     },
     {
-      "id": "gLQL8Mz0_Rc",
-      "titulo": "Protagonistas de la Patria Milagro: José Manuel Restrepo, Vicepresidente de la República de Colombia",
-      "canal": "Presidencia de la República - Colombia",
-      "fecha": "hace 2 m"
-    },
-    {
       "id": "rgTcTGWuXus",
       "titulo": "José Manuel Restrepo, nuevo VICEPRESIDENTE de Colombia",
       "canal": "RevistaSemana",
@@ -152,40 +200,16 @@
       "fecha": "hace 5 m"
     },
     {
-      "id": "B-DEdyBvGjI",
-      "titulo": "José Manuel Restrepo | Desnúdate con Eva",
-      "canal": "Desnúdate con Eva",
-      "fecha": "hace 2 a"
-    },
-    {
       "id": "BnLsYCfQqEw",
       "titulo": "José Manuel Restrepo cree en Dios, el diablo, el cielo y el infierno: esto dijo",
       "canal": "Vanessa De La Torre",
       "fecha": "hace 6 m"
     },
     {
-      "id": "zCpRU38a64A",
-      "titulo": "\"Lo oía llorar de la desesperación\": El quiebre de José Manuel Restrepo al recordar a su padre",
-      "canal": "Vanessa De La Torre",
-      "fecha": "hace 5 m"
-    },
-    {
       "id": "JV62LygsDds",
       "titulo": "Abelardo de la Espriella y José Manuel Restrepo| Desnúdate con Eva Rey",
       "canal": "Desnúdate con Eva",
       "fecha": "hace 7 m"
-    },
-    {
-      "id": "Gc6Xexr0Z_U",
-      "titulo": "José Manuel Restrepo revela por qué aceptó ser fórmula de Abelardo de la Espriella",
-      "canal": "Jhonny Romero - Tiempo de Calidad Podcast",
-      "fecha": "hace 6 m"
-    },
-    {
-      "id": "SwsdVK8vY2w",
-      "titulo": "Entrevista con José Manuel Restrepo, fórmula vicepresidencial del candidato Abelardo De la Espriella",
-      "canal": "EL HERALDO",
-      "fecha": "hace 5 m"
     },
     {
       "id": "nbYtWeEI9Ic",
@@ -260,12 +284,6 @@
       "fecha": "hace 3 m"
     },
     {
-      "id": "yv-lv9c_28k",
-      "titulo": "Colombia busca $41.000 millones de dólares en Nueva York: Habla el vicepresidente Restrepo",
-      "canal": "Canal 1",
-      "fecha": "hace 8 días"
-    },
-    {
       "id": "y_moTsUyl5w",
       "titulo": "Colombia's VP-elect José Manuel Restrepo lays out a new vision for US-Colombia trade and investment",
       "canal": "AtlanticCouncil",
@@ -308,12 +326,6 @@
       "fecha": "hace 3 sem."
     },
     {
-      "id": "CPKq0anOwn0",
-      "titulo": "¡CAOS EN CARACOL! José Manuel Restrepo DESTRUYE Preguntas Sesgadas de Periodista Izquierdista",
-      "canal": "Crisis y Poder",
-      "fecha": "hace 5 m"
-    },
-    {
       "id": "O4TE34kJHjo",
       "titulo": "DISCURSO COMPLETO de JOSÉ MANUEL RESTREPO ante la ASAMBLEA GENERAL de la ONU",
       "canal": "Diario AS",
@@ -348,18 +360,6 @@
       "titulo": "José Manuel Restrepo, ¿vuelve a la política? I Tener la razón no es suficiente I Teleantioquia",
       "canal": "Teleantioquia",
       "fecha": "hace 2 a"
-    },
-    {
-      "id": "oknFPpGHYVI",
-      "titulo": "José Manuel Restrepo Vicepresidente Electo: Su Primer Mensaje Sorprende a Colombia",
-      "canal": "RED MÁS Noticias",
-      "fecha": "hace 5 m"
-    },
-    {
-      "id": "2viWbgOMV5Q",
-      "titulo": "José Manuel Restrepo DEJÓ CALLADO a Néstor Morales y DENUNCIÓ Desfalco del Gobierno Petro EN VIVO",
-      "canal": "Crisis y Poder",
-      "fecha": "hace 4 m"
     }
   ]
 }
