@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T08:23:50.590Z",
+  "actualizado": "2026-12-12T01:49:04.718Z",
   "items": [
     {
       "id": "8jX-zFfEdJw",
@@ -14,16 +14,22 @@
       "fecha": "hace 4 m"
     },
     {
+      "id": "X-qzPWgABF8",
+      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
+      "canal": "Por la Derecha",
+      "fecha": "hace 4 días"
+    },
+    {
       "id": "HppmQJbtJfc",
       "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
       "canal": "RED MÁS Noticias",
       "fecha": "hace 2 m"
     },
     {
-      "id": "BIl3Dq6_xmE",
-      "titulo": "#EnVIVO: Entrevista vicepresidente electo José Manuel Restrepo | EL TIEMPO",
-      "canal": "EL TIEMPO",
-      "fecha": "Transmitido hace 5 m"
+      "id": "9gmMUG3Sglw",
+      "titulo": "Intervención del Vicepresidente de la República de Colombia, José Manuel Restrepo en la Cumbre",
+      "canal": "SEGIB",
+      "fecha": "hace 11 días"
     },
     {
       "id": "sAbO5f9NoD0",
@@ -32,34 +38,22 @@
       "fecha": "hace 2 m"
     },
     {
-      "id": "LzzgBr-OsSA",
-      "titulo": "Vicepresidente Juan Manuel Restrepo estuvo junto a los hinchas en el pase de Santa Fe a la final",
-      "canal": "La Kalle",
-      "fecha": "hace 15 h"
+      "id": "GhWAFZVyWmQ",
+      "titulo": "'Soy el vicepresidente del ‘tigre’: así le ha ido a Restrepo en la ONU | EL TIEMPO",
+      "canal": "EL TIEMPO",
+      "fecha": "hace 2 m"
     },
     {
-      "id": "X-qzPWgABF8",
-      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
-      "canal": "Por la Derecha",
-      "fecha": "hace 3 días"
-    },
-    {
-      "id": "_KVhPyMT-go",
-      "titulo": "Candidato vicepresidencial desbarató y remató a José Manuel Restrepo",
-      "canal": "Colombia Hoy 🇨🇴",
-      "fecha": "hace 7 m"
-    },
-    {
-      "id": "WroaEpbr01s",
-      "titulo": "“Se hizo lo que se podía hacer”: exministro Restrepo sobre por qué no subió precio de ACPM",
-      "canal": "Blu Radio",
-      "fecha": "hace 2 a"
+      "id": "jEFTmhCcNlU",
+      "titulo": "El vicepresidente JOSÉ MANUEL RESTREPO habla de la Milagro Week | El Debate",
+      "canal": "RevistaSemana",
+      "fecha": "Transmitido hace 4 sem."
     },
     {
       "id": "B9gJ4BFS9-E",
       "titulo": "De La Espriella presenta a José Manuel Restrepo, su vicepresidente, y lo compara con Marco Rubio",
       "canal": "Abelardo De La Espriella",
-      "fecha": "hace 8 m"
+      "fecha": "hace 9 m"
     },
     {
       "id": "WSJnF8nWbok",
@@ -71,12 +65,6 @@
       "id": "OOxTGXb5u7c",
       "titulo": "Esta vicepresidencia la aceptamos juntos, con mi señora e hijos -José Manuel Restrepo ",
       "canal": "LA TOBÓN SHOW",
-      "fecha": "hace 5 m"
-    },
-    {
-      "id": "EVW9Js-OAlw",
-      "titulo": "Lo que pocos conocían de José Manuel Restrepo fuera de la política | Lo Sé Todo, Colombia",
-      "canal": "Lo Sé Todo Colombia",
       "fecha": "hace 5 m"
     },
     {
@@ -92,10 +80,16 @@
       "fecha": "hace 2 m"
     },
     {
-      "id": "w9NLZv2-ke8",
-      "titulo": "Vicepresidente José Manuel Restrepo reduce 73 % el gasto mensual en personal de la Vicepresidencia.",
-      "canal": "Portal de Opinión",
-      "fecha": "hace 1 m"
+      "id": "BIl3Dq6_xmE",
+      "titulo": "#EnVIVO: Entrevista vicepresidente electo José Manuel Restrepo | EL TIEMPO",
+      "canal": "EL TIEMPO",
+      "fecha": "Transmitido hace 5 m"
+    },
+    {
+      "id": "EVW9Js-OAlw",
+      "titulo": "Lo que pocos conocían de José Manuel Restrepo fuera de la política | Lo Sé Todo, Colombia",
+      "canal": "Lo Sé Todo Colombia",
+      "fecha": "hace 5 m"
     },
     {
       "id": "FykEGzC0ayA",
@@ -110,10 +104,34 @@
       "fecha": "hace 5 m"
     },
     {
+      "id": "w9NLZv2-ke8",
+      "titulo": "Vicepresidente José Manuel Restrepo reduce 73 % el gasto mensual en personal de la Vicepresidencia.",
+      "canal": "Portal de Opinión",
+      "fecha": "hace 1 m"
+    },
+    {
+      "id": "cy38u-DHcfU",
+      "titulo": "José Manuel Restrepo, el exministro y académico que busca la Vicepresidencia de Colombia",
+      "canal": "FRANCE 24 Español",
+      "fecha": "hace 6 m"
+    },
+    {
       "id": "OTZ30pGG40g",
       "titulo": "Preguntas rápidas con José Manuel Restrepo, candidato a la vicepresidencia #soyimpresentable",
       "canal": "LOS40 Colombia",
       "fecha": "hace 5 m"
+    },
+    {
+      "id": "4405ievMvcs",
+      "titulo": "José Manuel Restrepo contó cómo fue que Abelardo De La Espriella le ofreció ser su Vicepresidente 🇨🇴",
+      "canal": "Joche Osorio",
+      "fecha": "hace 8 m"
+    },
+    {
+      "id": "WroaEpbr01s",
+      "titulo": "“Se hizo lo que se podía hacer”: exministro Restrepo sobre por qué no subió precio de ACPM",
+      "canal": "Blu Radio",
+      "fecha": "hace 2 a"
     },
     {
       "id": "zYQqANfYl10",
@@ -122,10 +140,10 @@
       "fecha": "hace 2 a"
     },
     {
-      "id": "Z-QYgZkn06k",
-      "titulo": "\"PAÍS DESTRUIDO\": José Manuel Restrepo acude a Estados Unidos y responde a lo entregado por Petro",
-      "canal": "RED MÁS Noticias",
-      "fecha": "hace 3 sem."
+      "id": "rwlgoq0aOBw",
+      "titulo": "Impuesto a gasolina y ACPM que quiere imponer Petro, atraería unos sobrecostos: José Manuel Restrepo",
+      "canal": "Nos Cogió La Noche Noticias",
+      "fecha": "hace 1 a"
     },
     {
       "id": "JV62LygsDds",
@@ -134,16 +152,10 @@
       "fecha": "hace 8 m"
     },
     {
-      "id": "CPKq0anOwn0",
-      "titulo": "¡CAOS EN CARACOL! José Manuel Restrepo DESTRUYE Preguntas Sesgadas de Periodista Izquierdista",
-      "canal": "Crisis y Poder",
-      "fecha": "hace 6 m"
-    },
-    {
-      "id": "rwlgoq0aOBw",
-      "titulo": "Impuesto a gasolina y ACPM que quiere imponer Petro, atraería unos sobrecostos: José Manuel Restrepo",
-      "canal": "Nos Cogió La Noche Noticias",
-      "fecha": "hace 1 a"
+      "id": "SwsdVK8vY2w",
+      "titulo": "Entrevista con José Manuel Restrepo, fórmula vicepresidencial del candidato Abelardo De la Espriella",
+      "canal": "EL HERALDO",
+      "fecha": "hace 5 m"
     },
     {
       "id": "BnLsYCfQqEw",
@@ -152,33 +164,39 @@
       "fecha": "hace 6 m"
     },
     {
-      "id": "SwsdVK8vY2w",
-      "titulo": "Entrevista con José Manuel Restrepo, fórmula vicepresidencial del candidato Abelardo De la Espriella",
-      "canal": "EL HERALDO",
+      "id": "nbYtWeEI9Ic",
+      "titulo": "La otra faceta del vicepresidente: Restrepo revela cómo desde hace años ayuda a parejas en crisis",
+      "canal": "Blu Radio",
       "fecha": "hace 5 m"
     },
     {
-      "id": "GhWAFZVyWmQ",
-      "titulo": "'Soy el vicepresidente del ‘tigre’: así le ha ido a Restrepo en la ONU | EL TIEMPO",
-      "canal": "EL TIEMPO",
-      "fecha": "hace 2 m"
+      "id": "B-DEdyBvGjI",
+      "titulo": "José Manuel Restrepo | Desnúdate con Eva",
+      "canal": "Desnúdate con Eva",
+      "fecha": "hace 2 a"
     },
     {
-      "id": "jEFTmhCcNlU",
-      "titulo": "El vicepresidente JOSÉ MANUEL RESTREPO habla de la Milagro Week | El Debate",
-      "canal": "RevistaSemana",
-      "fecha": "Transmitido hace 3 sem."
+      "id": "LzzgBr-OsSA",
+      "titulo": "Vicepresidente Juan Manuel Restrepo estuvo junto a los hinchas en el pase de Santa Fe a la final",
+      "canal": "La Kalle",
+      "fecha": "hace 15 h"
     },
     {
-      "id": "9gmMUG3Sglw",
-      "titulo": "Intervención del Vicepresidente de la República de Colombia, José Manuel Restrepo en la Cumbre",
-      "canal": "SEGIB",
-      "fecha": "hace 10 días"
+      "id": "_KVhPyMT-go",
+      "titulo": "Candidato vicepresidencial desbarató y remató a José Manuel Restrepo",
+      "canal": "Colombia Hoy 🇨🇴",
+      "fecha": "hace 7 m"
     },
     {
-      "id": "cy38u-DHcfU",
-      "titulo": "José Manuel Restrepo, el exministro y académico que busca la Vicepresidencia de Colombia",
-      "canal": "FRANCE 24 Español",
+      "id": "Z-QYgZkn06k",
+      "titulo": "\"PAÍS DESTRUIDO\": José Manuel Restrepo acude a Estados Unidos y responde a lo entregado por Petro",
+      "canal": "RED MÁS Noticias",
+      "fecha": "hace 3 sem."
+    },
+    {
+      "id": "CPKq0anOwn0",
+      "titulo": "¡CAOS EN CARACOL! José Manuel Restrepo DESTRUYE Preguntas Sesgadas de Periodista Izquierdista",
+      "canal": "Crisis y Poder",
       "fecha": "hace 6 m"
     },
     {
@@ -192,18 +210,6 @@
       "titulo": "Así fue como Abelardo De La Espriella invitó a José Manuel Restrepo #Shorts",
       "canal": "El Primer Paso Podcast",
       "fecha": "hace 4 m"
-    },
-    {
-      "id": "nbYtWeEI9Ic",
-      "titulo": "La otra faceta del vicepresidente: Restrepo revela cómo desde hace años ayuda a parejas en crisis",
-      "canal": "Blu Radio",
-      "fecha": "hace 5 m"
-    },
-    {
-      "id": "B-DEdyBvGjI",
-      "titulo": "José Manuel Restrepo | Desnúdate con Eva",
-      "canal": "Desnúdate con Eva",
-      "fecha": "hace 2 a"
     },
     {
       "id": "W-s1I1ZQ8mk",
@@ -270,12 +276,6 @@
       "titulo": "Perfil de José Manuel Restrepo, el vicepresidente de Abelardo de la Espriella: historia de vida",
       "canal": "Noticias Caracol",
       "fecha": "hace 4 m"
-    },
-    {
-      "id": "4405ievMvcs",
-      "titulo": "José Manuel Restrepo contó cómo fue que Abelardo De La Espriella le ofreció ser su Vicepresidente 🇨🇴",
-      "canal": "Joche Osorio",
-      "fecha": "hace 8 m"
     },
     {
       "id": "swroqc_9O5U",
