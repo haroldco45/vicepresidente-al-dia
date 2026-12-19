@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T13:00:26.987Z",
+  "actualizado": "2026-12-19T17:48:23.764Z",
   "items": [
     {
       "id": "8jX-zFfEdJw",
@@ -20,12 +20,6 @@
       "fecha": "hace 5 días"
     },
     {
-      "id": "ZtQJ6hlGQaY",
-      "titulo": "Discurso del vicepresidente José Manuel Restrepo en el cóctel de fin de año ",
-      "canal": "Instituto de Ciencia Política Hernán Echavarría Olózaga",
-      "fecha": "hace 14 h"
-    },
-    {
       "id": "HppmQJbtJfc",
       "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
       "canal": "RED MÁS Noticias",
@@ -44,52 +38,22 @@
       "fecha": "hace 2 m"
     },
     {
+      "id": "H9WDKI8Xb0c",
+      "titulo": "El vicepresidente electo, José Manuel Restrepo",
+      "canal": "LA LENGUA CARIBE",
+      "fecha": "hace 5 m"
+    },
+    {
+      "id": "ZtQJ6hlGQaY",
+      "titulo": "Discurso del vicepresidente José Manuel Restrepo en el cóctel de fin de año ",
+      "canal": "Instituto de Ciencia Política Hernán Echavarría Olózaga",
+      "fecha": "hace 19 h"
+    },
+    {
       "id": "9zDLXZDuXEk",
       "titulo": "Cátedra de Vicepresidente: José Manuel Restrepo explica cómo encender los motores del empleo",
       "canal": "Dorado Crítico",
       "fecha": "hace 7 m"
-    },
-    {
-      "id": "D1tWeUypssM",
-      "titulo": "¡Abelardo le abrió las puertas del Junior a José Manuel Restrepo y Santa Fe terminó campeón!",
-      "canal": "Canta Vallenato",
-      "fecha": "hace 2 días"
-    },
-    {
-      "id": "iUi-zzSLHXw",
-      "titulo": "vicepresidente José Manuel Restrepo presentó 20 acciones del Plan Destrabe",
-      "canal": "TDI Colombia Televisión",
-      "fecha": "hace 3 días"
-    },
-    {
-      "id": "B9gJ4BFS9-E",
-      "titulo": "De La Espriella presenta a José Manuel Restrepo, su vicepresidente, y lo compara con Marco Rubio",
-      "canal": "Abelardo De La Espriella",
-      "fecha": "hace 9 m"
-    },
-    {
-      "id": "X-qzPWgABF8",
-      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
-      "canal": "Por la Derecha",
-      "fecha": "hace 12 días"
-    },
-    {
-      "id": "b190AhX3xx0",
-      "titulo": "¡Cero aranceles! La llamada de José Manuel Restrepo a Mauricio Gómez tras acuerdo con EE. UU.",
-      "canal": "Canta Vallenato",
-      "fecha": "hace 2 días"
-    },
-    {
-      "id": "OOxTGXb5u7c",
-      "titulo": "Esta vicepresidencia la aceptamos juntos, con mi señora e hijos -José Manuel Restrepo ",
-      "canal": "LA TOBÓN SHOW",
-      "fecha": "hace 6 m"
-    },
-    {
-      "id": "79XBRbrR8VY",
-      "titulo": "José Manuel Restrepo habló ante Donald Trump: seguridad y democracia, en el centro de su mensaje",
-      "canal": "NotiRed360",
-      "fecha": "hace 2 m"
     },
     {
       "id": "ZDbuXsPQ4-Y",
@@ -98,27 +62,63 @@
       "fecha": "Transmitido hace 2 sem."
     },
     {
+      "id": "D1tWeUypssM",
+      "titulo": "¡Abelardo le abrió las puertas del Junior a José Manuel Restrepo y Santa Fe terminó campeón!",
+      "canal": "Canta Vallenato",
+      "fecha": "hace 2 días"
+    },
+    {
+      "id": "B9gJ4BFS9-E",
+      "titulo": "De La Espriella presenta a José Manuel Restrepo, su vicepresidente, y lo compara con Marco Rubio",
+      "canal": "Abelardo De La Espriella",
+      "fecha": "hace 9 m"
+    },
+    {
+      "id": "AbPWoiRdWyY",
+      "titulo": "José Manuel Restrepo - “Quien no aspira a más llegará a no ser nada\"",
+      "canal": "LA LUPA",
+      "fecha": "hace 6 m"
+    },
+    {
+      "id": "2Q3Sf7JEuCQ",
+      "titulo": "\"JOSÉ MANUEL RESTREPO ES LA CARETA\"",
+      "canal": "Tercer Canal",
+      "fecha": "hace 6 m"
+    },
+    {
+      "id": "iUi-zzSLHXw",
+      "titulo": "vicepresidente José Manuel Restrepo presentó 20 acciones del Plan Destrabe",
+      "canal": "TDI Colombia Televisión",
+      "fecha": "hace 3 días"
+    },
+    {
+      "id": "OOxTGXb5u7c",
+      "titulo": "Esta vicepresidencia la aceptamos juntos, con mi señora e hijos -José Manuel Restrepo ",
+      "canal": "LA TOBÓN SHOW",
+      "fecha": "hace 6 m"
+    },
+    {
+      "id": "b190AhX3xx0",
+      "titulo": "¡Cero aranceles! La llamada de José Manuel Restrepo a Mauricio Gómez tras acuerdo con EE. UU.",
+      "canal": "Canta Vallenato",
+      "fecha": "hace 2 días"
+    },
+    {
+      "id": "79XBRbrR8VY",
+      "titulo": "José Manuel Restrepo habló ante Donald Trump: seguridad y democracia, en el centro de su mensaje",
+      "canal": "NotiRed360",
+      "fecha": "hace 2 m"
+    },
+    {
+      "id": "X-qzPWgABF8",
+      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
+      "canal": "Por la Derecha",
+      "fecha": "hace 12 días"
+    },
+    {
       "id": "WSJnF8nWbok",
       "titulo": "Crucial encuentro entre el vicepresidente electo colombiano, José Manuel Restrepo y Marco Rubio",
       "canal": "NTN24",
-      "fecha": "hace 5 m"
-    },
-    {
-      "id": "34NrQk4XV5M",
-      "titulo": "José Manuel Restrepo llega a la Vicepresidencia: “Hoy arrancamos con un comité directivo ”",
-      "canal": "Diario Digital LARAZONCO",
-      "fecha": "hace 4 m"
-    },
-    {
-      "id": "jNc_abw8LIQ",
-      "titulo": "ATENCIÓN! Tremendo AGARRÓN: Les dijo de TODO! Carlos Cuevas a Oviedo y Restrepo! #política #noticias",
-      "canal": "Poder Y Nación",
-      "fecha": "hace 7 m"
-    },
-    {
-      "id": "H9WDKI8Xb0c",
-      "titulo": "El vicepresidente electo, José Manuel Restrepo",
-      "canal": "LA LENGUA CARIBE",
       "fecha": "hace 5 m"
     },
     {
@@ -140,22 +140,22 @@
       "fecha": "Transmitido hace 5 m"
     },
     {
-      "id": "zYQqANfYl10",
-      "titulo": "José Manuel Restrepo, ¿vuelve a la política? I Tener la razón no es suficiente I Teleantioquia",
-      "canal": "Teleantioquia",
-      "fecha": "hace 2 a"
-    },
-    {
       "id": "JV62LygsDds",
       "titulo": "Abelardo de la Espriella y José Manuel Restrepo| Desnúdate con Eva Rey",
       "canal": "Desnúdate con Eva",
       "fecha": "hace 8 m"
     },
     {
-      "id": "uQpUBQbNBh0",
-      "titulo": "José Manuel Restrepo: Llegó el momento de construir una Patria Milagro",
-      "canal": "Kienyke",
-      "fecha": "hace 6 m"
+      "id": "WroaEpbr01s",
+      "titulo": "“Se hizo lo que se podía hacer”: exministro Restrepo sobre por qué no subió precio de ACPM",
+      "canal": "Blu Radio",
+      "fecha": "hace 2 a"
+    },
+    {
+      "id": "_KVhPyMT-go",
+      "titulo": "Candidato vicepresidencial desbarató y remató a José Manuel Restrepo",
+      "canal": "Colombia Hoy 🇨🇴",
+      "fecha": "hace 7 m"
     },
     {
       "id": "MPOrQhuTnxw",
@@ -173,6 +173,48 @@
       "id": "BnLsYCfQqEw",
       "titulo": "José Manuel Restrepo cree en Dios, el diablo, el cielo y el infierno: esto dijo",
       "canal": "Vanessa De La Torre",
+      "fecha": "hace 6 m"
+    },
+    {
+      "id": "KD1Vty5JJAg",
+      "titulo": "José Manuel Restrepo: La Conversación Que Colombia Necesita Tener",
+      "canal": "Hermanas Carvajalino",
+      "fecha": "hace 6 m"
+    },
+    {
+      "id": "AWbEaYHThZM",
+      "titulo": "Habla Abelardo de la Espriella: “José Manuel Restrepo es el mejor vicepresidente y vamos a ganar”",
+      "canal": "LA FM Colombia",
+      "fecha": "hace 6 m"
+    },
+    {
+      "id": "fHC510Zq0NA",
+      "titulo": "José Manuel Restrepo, fórmula vicepresidencial de Abelardo de la Espriella en UNIMINUTO Radio",
+      "canal": "UNIMINUTO Radio",
+      "fecha": "Transmitido hace 9 m"
+    },
+    {
+      "id": "34NrQk4XV5M",
+      "titulo": "José Manuel Restrepo llega a la Vicepresidencia: “Hoy arrancamos con un comité directivo ”",
+      "canal": "Diario Digital LARAZONCO",
+      "fecha": "hace 4 m"
+    },
+    {
+      "id": "jNc_abw8LIQ",
+      "titulo": "ATENCIÓN! Tremendo AGARRÓN: Les dijo de TODO! Carlos Cuevas a Oviedo y Restrepo! #política #noticias",
+      "canal": "Poder Y Nación",
+      "fecha": "hace 7 m"
+    },
+    {
+      "id": "zYQqANfYl10",
+      "titulo": "José Manuel Restrepo, ¿vuelve a la política? I Tener la razón no es suficiente I Teleantioquia",
+      "canal": "Teleantioquia",
+      "fecha": "hace 2 a"
+    },
+    {
+      "id": "uQpUBQbNBh0",
+      "titulo": "José Manuel Restrepo: Llegó el momento de construir una Patria Milagro",
+      "canal": "Kienyke",
       "fecha": "hace 6 m"
     },
     {
@@ -206,28 +248,10 @@
       "fecha": "hace 6 m"
     },
     {
-      "id": "KD1Vty5JJAg",
-      "titulo": "José Manuel Restrepo: La Conversación Que Colombia Necesita Tener",
-      "canal": "Hermanas Carvajalino",
-      "fecha": "hace 6 m"
-    },
-    {
-      "id": "WroaEpbr01s",
-      "titulo": "“Se hizo lo que se podía hacer”: exministro Restrepo sobre por qué no subió precio de ACPM",
-      "canal": "Blu Radio",
-      "fecha": "hace 2 a"
-    },
-    {
       "id": "rwlgoq0aOBw",
       "titulo": "Impuesto a gasolina y ACPM que quiere imponer Petro, atraería unos sobrecostos: José Manuel Restrepo",
       "canal": "Nos Cogió La Noche Noticias",
       "fecha": "hace 1 a"
-    },
-    {
-      "id": "fHC510Zq0NA",
-      "titulo": "José Manuel Restrepo, fórmula vicepresidencial de Abelardo de la Espriella en UNIMINUTO Radio",
-      "canal": "UNIMINUTO Radio",
-      "fecha": "Transmitido hace 9 m"
     },
     {
       "id": "gLQL8Mz0_Rc",
@@ -290,12 +314,6 @@
       "fecha": "hace 5 m"
     },
     {
-      "id": "2Q3Sf7JEuCQ",
-      "titulo": "\"JOSÉ MANUEL RESTREPO ES LA CARETA\"",
-      "canal": "Tercer Canal",
-      "fecha": "hace 5 m"
-    },
-    {
       "id": "6eHEZ3YcS8o",
       "titulo": "Abelardo y José Manuel Restrepo muestran su química: chistes, política y confesiones en Noticias RCN",
       "canal": "Noticias RCN",
@@ -338,28 +356,10 @@
       "fecha": "hace 7 m"
     },
     {
-      "id": "_KVhPyMT-go",
-      "titulo": "Candidato vicepresidencial desbarató y remató a José Manuel Restrepo",
-      "canal": "Colombia Hoy 🇨🇴",
-      "fecha": "hace 7 m"
-    },
-    {
       "id": "yVY9_GRRWpc",
       "titulo": "José Manuel Restrepo: perfil del nuevo vicepresidente de Colombia - Noticias Telemedellín",
       "canal": "Noticias Telemedellín",
       "fecha": "hace 5 m"
-    },
-    {
-      "id": "uiYdZL5v3Vc",
-      "titulo": "Vicepresidente electo José Manuel Restrepo presentó los pilares de la relación de EE. UU. y Colombia",
-      "canal": "Noticias Caracol",
-      "fecha": "hace 5 m"
-    },
-    {
-      "id": "lqtByMEoOzI",
-      "titulo": "José Manuel Restrepo, vicepresidente de De la Espriella, habla en MiOriente",
-      "canal": "MiOriente",
-      "fecha": "Transmitido hace 6 m"
     }
   ]
 }
