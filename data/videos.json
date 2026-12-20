@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T04:44:45.227Z",
+  "actualizado": "2026-12-20T10:40:12.103Z",
   "items": [
     {
       "id": "8jX-zFfEdJw",
@@ -14,10 +14,10 @@
       "fecha": "hace 5 m"
     },
     {
-      "id": "EJVBwTP4EcA",
-      "titulo": "Las REVELACIONES del Vice Jose Manuel Restrepo que han GOLPEADO al Pacto Histerico",
-      "canal": "Por la Derecha",
-      "fecha": "hace 5 días"
+      "id": "GhWAFZVyWmQ",
+      "titulo": "'Soy el vicepresidente del ‘tigre’: así le ha ido a Restrepo en la ONU | EL TIEMPO",
+      "canal": "EL TIEMPO",
+      "fecha": "hace 2 m"
     },
     {
       "id": "sAbO5f9NoD0",
@@ -26,28 +26,10 @@
       "fecha": "hace 2 m"
     },
     {
-      "id": "GhWAFZVyWmQ",
-      "titulo": "'Soy el vicepresidente del ‘tigre’: así le ha ido a Restrepo en la ONU | EL TIEMPO",
-      "canal": "EL TIEMPO",
-      "fecha": "hace 2 m"
-    },
-    {
-      "id": "ZtQJ6hlGQaY",
-      "titulo": "Discurso del vicepresidente José Manuel Restrepo en el cóctel de fin de año ",
-      "canal": "Instituto de Ciencia Política Hernán Echavarría Olózaga",
-      "fecha": "hace 1 día"
-    },
-    {
       "id": "H9WDKI8Xb0c",
       "titulo": "El vicepresidente electo, José Manuel Restrepo",
       "canal": "LA LENGUA CARIBE",
       "fecha": "hace 5 m"
-    },
-    {
-      "id": "HppmQJbtJfc",
-      "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
-      "canal": "RED MÁS Noticias",
-      "fecha": "hace 2 m"
     },
     {
       "id": "9zDLXZDuXEk",
@@ -56,10 +38,10 @@
       "fecha": "hace 7 m"
     },
     {
-      "id": "D1tWeUypssM",
-      "titulo": "¡Abelardo le abrió las puertas del Junior a José Manuel Restrepo y Santa Fe terminó campeón!",
-      "canal": "Canta Vallenato",
-      "fecha": "hace 2 días"
+      "id": "HppmQJbtJfc",
+      "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
+      "canal": "RED MÁS Noticias",
+      "fecha": "hace 2 m"
     },
     {
       "id": "B9gJ4BFS9-E",
@@ -68,16 +50,16 @@
       "fecha": "hace 9 m"
     },
     {
-      "id": "ZDbuXsPQ4-Y",
-      "titulo": "Ley de Rescate Fiscal: ¿qué se definió en el Congreso? José Manuel Restrepo en Nos Cogió la Noche",
-      "canal": "Nos Cogió La Noche Noticias",
-      "fecha": "Transmitido hace 2 sem."
+      "id": "2Q3Sf7JEuCQ",
+      "titulo": "\"JOSÉ MANUEL RESTREPO ES LA CARETA\"",
+      "canal": "Tercer Canal",
+      "fecha": "hace 6 m"
     },
     {
-      "id": "X-qzPWgABF8",
-      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
-      "canal": "Por la Derecha",
-      "fecha": "hace 12 días"
+      "id": "D1tWeUypssM",
+      "titulo": "¡Abelardo le abrió las puertas del Junior a José Manuel Restrepo y Santa Fe terminó campeón!",
+      "canal": "Canta Vallenato",
+      "fecha": "hace 3 días"
     },
     {
       "id": "OOxTGXb5u7c",
@@ -92,28 +74,46 @@
       "fecha": "hace 2 m"
     },
     {
-      "id": "b190AhX3xx0",
-      "titulo": "¡Cero aranceles! La llamada de José Manuel Restrepo a Mauricio Gómez tras acuerdo con EE. UU.",
-      "canal": "Canta Vallenato",
-      "fecha": "hace 2 días"
-    },
-    {
       "id": "WSJnF8nWbok",
       "titulo": "Crucial encuentro entre el vicepresidente electo colombiano, José Manuel Restrepo y Marco Rubio",
       "canal": "NTN24",
       "fecha": "hace 5 m"
     },
     {
-      "id": "QPfxz0P09-E",
-      "titulo": "¡Con mariachis y militares! José Manuel Restrepo sorprende a su esposa en su cumpleaños",
-      "canal": "Canta Vallenato",
-      "fecha": "hace 7 h"
-    },
-    {
       "id": "34NrQk4XV5M",
       "titulo": "José Manuel Restrepo llega a la Vicepresidencia: “Hoy arrancamos con un comité directivo ”",
       "canal": "Diario Digital LARAZONCO",
       "fecha": "hace 4 m"
+    },
+    {
+      "id": "QPfxz0P09-E",
+      "titulo": "¡Con mariachis y militares! José Manuel Restrepo sorprende a su esposa en su cumpleaños",
+      "canal": "Canta Vallenato",
+      "fecha": "hace 13 h"
+    },
+    {
+      "id": "uGSqKiF82Kk",
+      "titulo": "Vicepresidente frena en seco a De la Espriella en pleno reporte",
+      "canal": "Ciudad y Región Noticias",
+      "fecha": "hace 4 m"
+    },
+    {
+      "id": "gLQL8Mz0_Rc",
+      "titulo": "Protagonistas de la Patria Milagro: José Manuel Restrepo, Vicepresidente de la República de Colombia",
+      "canal": "Presidencia de la República - Colombia",
+      "fecha": "hace 3 m"
+    },
+    {
+      "id": "fHC510Zq0NA",
+      "titulo": "José Manuel Restrepo, fórmula vicepresidencial de Abelardo de la Espriella en UNIMINUTO Radio",
+      "canal": "UNIMINUTO Radio",
+      "fecha": "Transmitido hace 9 m"
+    },
+    {
+      "id": "BIl3Dq6_xmE",
+      "titulo": "#EnVIVO: Entrevista vicepresidente electo José Manuel Restrepo | EL TIEMPO",
+      "canal": "EL TIEMPO",
+      "fecha": "Transmitido hace 5 m"
     },
     {
       "id": "FykEGzC0ayA",
@@ -128,22 +128,16 @@
       "fecha": "hace 9 m"
     },
     {
-      "id": "BIl3Dq6_xmE",
-      "titulo": "#EnVIVO: Entrevista vicepresidente electo José Manuel Restrepo | EL TIEMPO",
-      "canal": "EL TIEMPO",
-      "fecha": "Transmitido hace 5 m"
-    },
-    {
       "id": "JV62LygsDds",
       "titulo": "Abelardo de la Espriella y José Manuel Restrepo| Desnúdate con Eva Rey",
       "canal": "Desnúdate con Eva",
       "fecha": "hace 8 m"
     },
     {
-      "id": "_KVhPyMT-go",
-      "titulo": "Candidato vicepresidencial desbarató y remató a José Manuel Restrepo",
-      "canal": "Colombia Hoy 🇨🇴",
-      "fecha": "hace 7 m"
+      "id": "X-qzPWgABF8",
+      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
+      "canal": "Por la Derecha",
+      "fecha": "hace 13 días"
     },
     {
       "id": "rwlgoq0aOBw",
@@ -152,16 +146,70 @@
       "fecha": "hace 1 a"
     },
     {
+      "id": "MPOrQhuTnxw",
+      "titulo": "\"El vicepresidente del Tigre\": Esta fue la particular charla entre Donald Trump y Restrepo",
+      "canal": "Tendencia Política",
+      "fecha": "hace 2 m"
+    },
+    {
+      "id": "_KVhPyMT-go",
+      "titulo": "Candidato vicepresidencial desbarató y remató a José Manuel Restrepo",
+      "canal": "Colombia Hoy 🇨🇴",
+      "fecha": "hace 7 m"
+    },
+    {
+      "id": "jEFTmhCcNlU",
+      "titulo": "El vicepresidente JOSÉ MANUEL RESTREPO habla de la Milagro Week | El Debate",
+      "canal": "RevistaSemana",
+      "fecha": "Transmitido hace 1 m"
+    },
+    {
+      "id": "BnLsYCfQqEw",
+      "titulo": "José Manuel Restrepo cree en Dios, el diablo, el cielo y el infierno: esto dijo",
+      "canal": "Vanessa De La Torre",
+      "fecha": "hace 6 m"
+    },
+    {
       "id": "zwgI3k26a4k",
       "titulo": "\"Vamos a recibir un país destrozado\": José Manuel Restrepo expone la crisis de Colombia",
       "canal": "El Primer Paso Podcast",
       "fecha": "hace 6 m"
     },
     {
-      "id": "MPOrQhuTnxw",
-      "titulo": "\"El vicepresidente del Tigre\": Esta fue la particular charla entre Donald Trump y Restrepo",
-      "canal": "Tendencia Política",
-      "fecha": "hace 2 m"
+      "id": "nbYtWeEI9Ic",
+      "titulo": "La otra faceta del vicepresidente: Restrepo revela cómo desde hace años ayuda a parejas en crisis",
+      "canal": "Blu Radio",
+      "fecha": "hace 5 m"
+    },
+    {
+      "id": "TZe66xuoFkA",
+      "titulo": "Su faceta más personal: José Manuel Restrepo revela cómo ayuda a salvar parejas en crisis",
+      "canal": "Acento Colombia",
+      "fecha": "hace 5 m"
+    },
+    {
+      "id": "EJVBwTP4EcA",
+      "titulo": "Las REVELACIONES del Vice Jose Manuel Restrepo que han GOLPEADO al Pacto Histerico",
+      "canal": "Por la Derecha",
+      "fecha": "hace 5 días"
+    },
+    {
+      "id": "ZtQJ6hlGQaY",
+      "titulo": "Discurso del vicepresidente José Manuel Restrepo en el cóctel de fin de año ",
+      "canal": "Instituto de Ciencia Política Hernán Echavarría Olózaga",
+      "fecha": "hace 1 día"
+    },
+    {
+      "id": "ZDbuXsPQ4-Y",
+      "titulo": "Ley de Rescate Fiscal: ¿qué se definió en el Congreso? José Manuel Restrepo en Nos Cogió la Noche",
+      "canal": "Nos Cogió La Noche Noticias",
+      "fecha": "Transmitido hace 2 sem."
+    },
+    {
+      "id": "b190AhX3xx0",
+      "titulo": "¡Cero aranceles! La llamada de José Manuel Restrepo a Mauricio Gómez tras acuerdo con EE. UU.",
+      "canal": "Canta Vallenato",
+      "fecha": "hace 2 días"
     },
     {
       "id": "KD1Vty5JJAg",
@@ -176,40 +224,10 @@
       "fecha": "hace 6 m"
     },
     {
-      "id": "BnLsYCfQqEw",
-      "titulo": "José Manuel Restrepo cree en Dios, el diablo, el cielo y el infierno: esto dijo",
-      "canal": "Vanessa De La Torre",
-      "fecha": "hace 6 m"
-    },
-    {
-      "id": "fHC510Zq0NA",
-      "titulo": "José Manuel Restrepo, fórmula vicepresidencial de Abelardo de la Espriella en UNIMINUTO Radio",
-      "canal": "UNIMINUTO Radio",
-      "fecha": "Transmitido hace 9 m"
-    },
-    {
-      "id": "2Q3Sf7JEuCQ",
-      "titulo": "\"JOSÉ MANUEL RESTREPO ES LA CARETA\"",
-      "canal": "Tercer Canal",
-      "fecha": "hace 6 m"
-    },
-    {
-      "id": "uGSqKiF82Kk",
-      "titulo": "Vicepresidente frena en seco a De la Espriella en pleno reporte",
-      "canal": "Ciudad y Región Noticias",
-      "fecha": "hace 4 m"
-    },
-    {
       "id": "l1xMuxYj-fI",
       "titulo": "Declaración a medios del vicepresidente José Manuel Restrepo",
       "canal": "Canal Institucional",
       "fecha": "Transmitido hace 1 m"
-    },
-    {
-      "id": "nbYtWeEI9Ic",
-      "titulo": "La otra faceta del vicepresidente: Restrepo revela cómo desde hace años ayuda a parejas en crisis",
-      "canal": "Blu Radio",
-      "fecha": "hace 5 m"
     },
     {
       "id": "iUi-zzSLHXw",
@@ -264,12 +282,6 @@
       "titulo": "José Manuel Restrepo, nuevo VICEPRESIDENTE de Colombia",
       "canal": "RevistaSemana",
       "fecha": "hace 5 m"
-    },
-    {
-      "id": "gLQL8Mz0_Rc",
-      "titulo": "Protagonistas de la Patria Milagro: José Manuel Restrepo, Vicepresidente de la República de Colombia",
-      "canal": "Presidencia de la República - Colombia",
-      "fecha": "hace 3 m"
     },
     {
       "id": "Gc6Xexr0Z_U",
@@ -348,18 +360,6 @@
       "titulo": "Hablemos Temprano con José Manuel Restrepo, fórmula vicepresidencial de Abelardo de la Espriella",
       "canal": "Noticias Telemedellín",
       "fecha": "hace 9 m"
-    },
-    {
-      "id": "YNuRS3ROf70",
-      "titulo": "José Manuel Restrepo, vicepresidente electo, explica prioridades que tendrá Gobierno De la Espriella",
-      "canal": "Noticias Caracol",
-      "fecha": "Transmitido hace 5 m"
-    },
-    {
-      "id": "d0NUGm8keX0",
-      "titulo": "Lo que dijo José Manuel Restrepo sobre los decretos que se vendrían con el gobierno de la Espriella",
-      "canal": "Noticias RCN",
-      "fecha": "hace 4 m"
     }
   ]
 }
