@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T03:04:18.233Z",
+  "actualizado": "2026-12-24T10:49:53.913Z",
   "items": [
     {
       "id": "8jX-zFfEdJw",
@@ -20,10 +20,10 @@
       "fecha": "hace 3 m"
     },
     {
-      "id": "9zDLXZDuXEk",
-      "titulo": "Cátedra de Vicepresidente: José Manuel Restrepo explica cómo encender los motores del empleo",
-      "canal": "Dorado Crítico",
-      "fecha": "hace 7 m"
+      "id": "B9gJ4BFS9-E",
+      "titulo": "De La Espriella presenta a José Manuel Restrepo, su vicepresidente, y lo compara con Marco Rubio",
+      "canal": "Abelardo De La Espriella",
+      "fecha": "hace 9 m"
     },
     {
       "id": "4405ievMvcs",
@@ -32,28 +32,28 @@
       "fecha": "hace 9 m"
     },
     {
+      "id": "a5eqIZ4uxNw",
+      "titulo": "¡El mejor regalo de Navidad! José Manuel Restrepo entrega casa a doña Pastora tras el terremoto",
+      "canal": "Canta Vallenato",
+      "fecha": "hace 1 día"
+    },
+    {
       "id": "WSJnF8nWbok",
       "titulo": "Crucial encuentro entre el vicepresidente electo colombiano, José Manuel Restrepo y Marco Rubio",
       "canal": "NTN24",
       "fecha": "hace 5 m"
     },
     {
-      "id": "B9gJ4BFS9-E",
-      "titulo": "De La Espriella presenta a José Manuel Restrepo, su vicepresidente, y lo compara con Marco Rubio",
-      "canal": "Abelardo De La Espriella",
-      "fecha": "hace 9 m"
-    },
-    {
-      "id": "etKJZ5jMd2g",
-      "titulo": "¡El milagro de Navidad de don Jaber! José Manuel Restrepo cumplió su promesa tras el terremoto",
+      "id": "QPfxz0P09-E",
+      "titulo": "¡Con mariachis y militares! José Manuel Restrepo sorprende a su esposa en su cumpleaños",
       "canal": "Canta Vallenato",
-      "fecha": "hace 1 día"
+      "fecha": "hace 4 días"
     },
     {
-      "id": "34NrQk4XV5M",
-      "titulo": "José Manuel Restrepo llega a la Vicepresidencia: “Hoy arrancamos con un comité directivo ”",
-      "canal": "Diario Digital LARAZONCO",
-      "fecha": "hace 4 m"
+      "id": "HppmQJbtJfc",
+      "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
+      "canal": "RED MÁS Noticias",
+      "fecha": "hace 3 m"
     },
     {
       "id": "H9WDKI8Xb0c",
@@ -62,10 +62,10 @@
       "fecha": "hace 5 m"
     },
     {
-      "id": "HppmQJbtJfc",
-      "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
-      "canal": "RED MÁS Noticias",
-      "fecha": "hace 3 m"
+      "id": "34NrQk4XV5M",
+      "titulo": "José Manuel Restrepo llega a la Vicepresidencia: “Hoy arrancamos con un comité directivo ”",
+      "canal": "Diario Digital LARAZONCO",
+      "fecha": "hace 4 m"
     },
     {
       "id": "OOxTGXb5u7c",
@@ -98,28 +98,16 @@
       "fecha": "hace 4 m"
     },
     {
-      "id": "BIl3Dq6_xmE",
-      "titulo": "#EnVIVO: Entrevista vicepresidente electo José Manuel Restrepo | EL TIEMPO",
-      "canal": "EL TIEMPO",
-      "fecha": "Transmitido hace 5 m"
-    },
-    {
-      "id": "a5eqIZ4uxNw",
-      "titulo": "¡El mejor regalo de Navidad! José Manuel Restrepo entrega casa a doña Pastora tras el terremoto",
-      "canal": "Canta Vallenato",
-      "fecha": "hace 1 día"
-    },
-    {
       "id": "fHC510Zq0NA",
       "titulo": "José Manuel Restrepo, fórmula vicepresidencial de Abelardo de la Espriella en UNIMINUTO Radio",
       "canal": "UNIMINUTO Radio",
       "fecha": "Transmitido hace 9 m"
     },
     {
-      "id": "rgTcTGWuXus",
-      "titulo": "José Manuel Restrepo, nuevo VICEPRESIDENTE de Colombia",
-      "canal": "RevistaSemana",
-      "fecha": "hace 6 m"
+      "id": "BIl3Dq6_xmE",
+      "titulo": "#EnVIVO: Entrevista vicepresidente electo José Manuel Restrepo | EL TIEMPO",
+      "canal": "EL TIEMPO",
+      "fecha": "Transmitido hace 5 m"
     },
     {
       "id": "FykEGzC0ayA",
@@ -128,10 +116,28 @@
       "fecha": "hace 6 m"
     },
     {
-      "id": "hsfXLTWi_i8",
-      "titulo": "Llegamos a Presidencia con varios terremotos: el de Chocó y lo que dejó Petro: José Manuel Restrepo",
-      "canal": "Nos Cogió La Noche Noticias",
-      "fecha": "hace 2 días"
+      "id": "rgTcTGWuXus",
+      "titulo": "José Manuel Restrepo, nuevo VICEPRESIDENTE de Colombia",
+      "canal": "RevistaSemana",
+      "fecha": "hace 6 m"
+    },
+    {
+      "id": "etKJZ5jMd2g",
+      "titulo": "¡El milagro de Navidad de don Jaber! José Manuel Restrepo cumplió su promesa tras el terremoto",
+      "canal": "Canta Vallenato",
+      "fecha": "hace 1 día"
+    },
+    {
+      "id": "tH9dZB_MUE8",
+      "titulo": "José Manuel Restrepo analiza la ley de rescate fiscal y el futuro de Colombia | Canal 1 Noticias",
+      "canal": "Canal 1",
+      "fecha": "hace 1 día"
+    },
+    {
+      "id": "zYQqANfYl10",
+      "titulo": "José Manuel Restrepo, ¿vuelve a la política? I Tener la razón no es suficiente I Teleantioquia",
+      "canal": "Teleantioquia",
+      "fecha": "hace 2 a"
     },
     {
       "id": "NiQwwI2Cjo0",
@@ -140,10 +146,10 @@
       "fecha": "hace 1 a"
     },
     {
-      "id": "lqtByMEoOzI",
-      "titulo": "José Manuel Restrepo, vicepresidente de De la Espriella, habla en MiOriente",
-      "canal": "MiOriente",
-      "fecha": "Transmitido hace 6 m"
+      "id": "WroaEpbr01s",
+      "titulo": "“Se hizo lo que se podía hacer”: exministro Restrepo sobre por qué no subió precio de ACPM",
+      "canal": "Blu Radio",
+      "fecha": "hace 2 a"
     },
     {
       "id": "JV62LygsDds",
@@ -155,18 +161,6 @@
       "id": "SwsdVK8vY2w",
       "titulo": "Entrevista con José Manuel Restrepo, fórmula vicepresidencial del candidato Abelardo De la Espriella",
       "canal": "EL HERALDO",
-      "fecha": "hace 6 m"
-    },
-    {
-      "id": "X-qzPWgABF8",
-      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
-      "canal": "Por la Derecha",
-      "fecha": "hace 2 sem."
-    },
-    {
-      "id": "BnLsYCfQqEw",
-      "titulo": "José Manuel Restrepo cree en Dios, el diablo, el cielo y el infierno: esto dijo",
-      "canal": "Vanessa De La Torre",
       "fecha": "hace 6 m"
     },
     {
@@ -182,6 +176,36 @@
       "fecha": "hace 5 m"
     },
     {
+      "id": "hsfXLTWi_i8",
+      "titulo": "Llegamos a Presidencia con varios terremotos: el de Chocó y lo que dejó Petro: José Manuel Restrepo",
+      "canal": "Nos Cogió La Noche Noticias",
+      "fecha": "hace 2 días"
+    },
+    {
+      "id": "9zDLXZDuXEk",
+      "titulo": "Cátedra de Vicepresidente: José Manuel Restrepo explica cómo encender los motores del empleo",
+      "canal": "Dorado Crítico",
+      "fecha": "hace 7 m"
+    },
+    {
+      "id": "lqtByMEoOzI",
+      "titulo": "José Manuel Restrepo, vicepresidente de De la Espriella, habla en MiOriente",
+      "canal": "MiOriente",
+      "fecha": "Transmitido hace 6 m"
+    },
+    {
+      "id": "X-qzPWgABF8",
+      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
+      "canal": "Por la Derecha",
+      "fecha": "hace 2 sem."
+    },
+    {
+      "id": "BnLsYCfQqEw",
+      "titulo": "José Manuel Restrepo cree en Dios, el diablo, el cielo y el infierno: esto dijo",
+      "canal": "Vanessa De La Torre",
+      "fecha": "hace 6 m"
+    },
+    {
       "id": "ITyTqOGRR70",
       "titulo": "Según José Manuel Restrepo Aída Quilcué es la candidata fantasma",
       "canal": "Me Vale",
@@ -192,12 +216,6 @@
       "titulo": "Revive la entrevista con José Manuel Restrepo y conoce más de este candidato a la vicepresidencia",
       "canal": "Portal de Opinión",
       "fecha": "hace 8 m"
-    },
-    {
-      "id": "zYQqANfYl10",
-      "titulo": "José Manuel Restrepo, ¿vuelve a la política? I Tener la razón no es suficiente I Teleantioquia",
-      "canal": "Teleantioquia",
-      "fecha": "hace 2 a"
     },
     {
       "id": "CANZa6X-GQQ",
@@ -228,12 +246,6 @@
       "titulo": "¡Firme por la Patria! El emotivo recibimiento al vicepresidente José Manuel Restrepo",
       "canal": "Canta Vallenato",
       "fecha": "hace 1 día"
-    },
-    {
-      "id": "WroaEpbr01s",
-      "titulo": "“Se hizo lo que se podía hacer”: exministro Restrepo sobre por qué no subió precio de ACPM",
-      "canal": "Blu Radio",
-      "fecha": "hace 2 a"
     },
     {
       "id": "LzzgBr-OsSA",
@@ -320,12 +332,6 @@
       "fecha": "hace 5 días"
     },
     {
-      "id": "QPfxz0P09-E",
-      "titulo": "¡Con mariachis y militares! José Manuel Restrepo sorprende a su esposa en su cumpleaños",
-      "canal": "Canta Vallenato",
-      "fecha": "hace 2 días"
-    },
-    {
       "id": "abZThsEQnoM",
       "titulo": "¿Cómo le cambió la vida a José Manuel Restrepo desde que es vicepresidente de la República?",
       "canal": "Nos Cogió La Noche Noticias",
@@ -354,12 +360,6 @@
       "titulo": "¡Cero aranceles! La llamada de José Manuel Restrepo a Mauricio Gómez tras acuerdo con EE. UU.",
       "canal": "Canta Vallenato",
       "fecha": "hace 4 días"
-    },
-    {
-      "id": "AWbEaYHThZM",
-      "titulo": "Habla Abelardo de la Espriella: “José Manuel Restrepo es el mejor vicepresidente y vamos a ganar”",
-      "canal": "LA FM Colombia",
-      "fecha": "hace 6 m"
     }
   ]
 }
