@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T05:04:30.917Z",
+  "actualizado": "2026-12-27T11:58:31.635Z",
   "items": [
     {
       "id": "8jX-zFfEdJw",
@@ -14,21 +14,21 @@
       "fecha": "hace 5 m"
     },
     {
-      "id": "HppmQJbtJfc",
-      "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
-      "canal": "RED MÁS Noticias",
-      "fecha": "hace 3 m"
-    },
-    {
-      "id": "B9gJ4BFS9-E",
-      "titulo": "De La Espriella presenta a José Manuel Restrepo, su vicepresidente, y lo compara con Marco Rubio",
-      "canal": "Abelardo De La Espriella",
-      "fecha": "hace 9 m"
-    },
-    {
       "id": "sAbO5f9NoD0",
       "titulo": "COLOMBIA \"ESTUVO A PUNTO DE PERDER LA DEMOCRACIA\": vicepresidente José Manuel Restrepo",
       "canal": "NTN24",
+      "fecha": "hace 3 m"
+    },
+    {
+      "id": "FykEGzC0ayA",
+      "titulo": "\"Le paré el beso hasta que fuera mi novia\": José Manuel Restrepo | Vanessa de la Torre",
+      "canal": "Vanessa De La Torre",
+      "fecha": "hace 7 m"
+    },
+    {
+      "id": "HppmQJbtJfc",
+      "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
+      "canal": "RED MÁS Noticias",
       "fecha": "hace 3 m"
     },
     {
@@ -36,6 +36,12 @@
       "titulo": "Crucial encuentro entre el vicepresidente electo colombiano, José Manuel Restrepo y Marco Rubio",
       "canal": "NTN24",
       "fecha": "hace 5 m"
+    },
+    {
+      "id": "B9gJ4BFS9-E",
+      "titulo": "De La Espriella presenta a José Manuel Restrepo, su vicepresidente, y lo compara con Marco Rubio",
+      "canal": "Abelardo De La Espriella",
+      "fecha": "hace 9 m"
     },
     {
       "id": "hsfXLTWi_i8",
@@ -50,12 +56,6 @@
       "fecha": "hace 4 m"
     },
     {
-      "id": "U6Xy_lK5GNk",
-      "titulo": "El remate de la tributaria expuso el declive del protagonismo de Restrepo - DLR",
-      "canal": "La Silla Vacía",
-      "fecha": "hace 4 días"
-    },
-    {
       "id": "79XBRbrR8VY",
       "titulo": "José Manuel Restrepo habló ante Donald Trump: seguridad y democracia, en el centro de su mensaje",
       "canal": "NotiRed360",
@@ -68,16 +68,22 @@
       "fecha": "hace 6 m"
     },
     {
+      "id": "jNc_abw8LIQ",
+      "titulo": "ATENCIÓN! Tremendo AGARRÓN: Les dijo de TODO! Carlos Cuevas a Oviedo y Restrepo! #política #noticias",
+      "canal": "Poder Y Nación",
+      "fecha": "hace 7 m"
+    },
+    {
+      "id": "U6Xy_lK5GNk",
+      "titulo": "El remate de la tributaria expuso el declive del protagonismo de Restrepo - DLR",
+      "canal": "La Silla Vacía",
+      "fecha": "hace 4 días"
+    },
+    {
       "id": "y_moTsUyl5w",
       "titulo": "Colombia's VP-elect José Manuel Restrepo lays out a new vision for US-Colombia trade and investment",
       "canal": "AtlanticCouncil",
       "fecha": "hace 5 m"
-    },
-    {
-      "id": "ZtQJ6hlGQaY",
-      "titulo": "Discurso del vicepresidente José Manuel Restrepo en el cóctel de fin de año ",
-      "canal": "Instituto de Ciencia Política Hernán Echavarría Olózaga",
-      "fecha": "hace 8 días"
     },
     {
       "id": "gLQL8Mz0_Rc",
@@ -98,34 +104,34 @@
       "fecha": "Transmitido hace 9 m"
     },
     {
-      "id": "X-qzPWgABF8",
-      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
-      "canal": "Por la Derecha",
-      "fecha": "hace 2 sem."
-    },
-    {
-      "id": "r3NtPFgXI5o",
-      "titulo": "De La Espriella NO viaja a cumbre de TRUMP en Miami: envía a José Manuel Restrepo",
-      "canal": "RED MÁS Noticias",
-      "fecha": "hace 4 días"
-    },
-    {
       "id": "BIl3Dq6_xmE",
       "titulo": "#EnVIVO: Entrevista vicepresidente electo José Manuel Restrepo | EL TIEMPO",
       "canal": "EL TIEMPO",
       "fecha": "Transmitido hace 5 m"
     },
     {
-      "id": "FykEGzC0ayA",
-      "titulo": "\"Le paré el beso hasta que fuera mi novia\": José Manuel Restrepo | Vanessa de la Torre",
-      "canal": "Vanessa De La Torre",
+      "id": "cy38u-DHcfU",
+      "titulo": "José Manuel Restrepo, el exministro y académico que busca la Vicepresidencia de Colombia",
+      "canal": "FRANCE 24 Español",
       "fecha": "hace 7 m"
+    },
+    {
+      "id": "VnmeerLh1HQ",
+      "titulo": "Intervención del Vicepresidente de Colombia, José Manuel Restrepo, ante la ONU",
+      "canal": "Presidencia de la República - Colombia",
+      "fecha": "Transmitido hace 3 m"
+    },
+    {
+      "id": "X-qzPWgABF8",
+      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
+      "canal": "Por la Derecha",
+      "fecha": "hace 2 sem."
     },
     {
       "id": "eGNduEw6Qug",
       "titulo": "\"Petro se ferió el Estado\": José Manuel Restrepo, vicepresidente de la República.",
       "canal": "Nos Cogió La Noche Noticias",
-      "fecha": "hace 8 h"
+      "fecha": "hace 14 h"
     },
     {
       "id": "eZTHYzuFheY",
@@ -134,40 +140,16 @@
       "fecha": "hace 6 m"
     },
     {
-      "id": "tH9dZB_MUE8",
-      "titulo": "José Manuel Restrepo analiza la ley de rescate fiscal y el futuro de Colombia | Canal 1 Noticias",
-      "canal": "Canal 1",
-      "fecha": "hace 4 días"
-    },
-    {
       "id": "GPEeKjut8Lk",
       "titulo": "\"Petro se comió el Estado\": Restrepo encontró 75 contratistas y deja solo 7",
       "canal": "Colombia despierta ",
       "fecha": "hace 1 día"
     },
     {
-      "id": "rwlgoq0aOBw",
-      "titulo": "Impuesto a gasolina y ACPM que quiere imponer Petro, atraería unos sobrecostos: José Manuel Restrepo",
-      "canal": "Nos Cogió La Noche Noticias",
-      "fecha": "hace 1 a"
-    },
-    {
-      "id": "jNc_abw8LIQ",
-      "titulo": "ATENCIÓN! Tremendo AGARRÓN: Les dijo de TODO! Carlos Cuevas a Oviedo y Restrepo! #política #noticias",
-      "canal": "Poder Y Nación",
-      "fecha": "hace 7 m"
-    },
-    {
-      "id": "lqtByMEoOzI",
-      "titulo": "José Manuel Restrepo, vicepresidente de De la Espriella, habla en MiOriente",
-      "canal": "MiOriente",
-      "fecha": "Transmitido hace 6 m"
-    },
-    {
-      "id": "SwsdVK8vY2w",
-      "titulo": "Entrevista con José Manuel Restrepo, fórmula vicepresidencial del candidato Abelardo De la Espriella",
-      "canal": "EL HERALDO",
-      "fecha": "hace 6 m"
+      "id": "tH9dZB_MUE8",
+      "titulo": "José Manuel Restrepo analiza la ley de rescate fiscal y el futuro de Colombia | Canal 1 Noticias",
+      "canal": "Canal 1",
+      "fecha": "hace 4 días"
     },
     {
       "id": "JV62LygsDds",
@@ -176,10 +158,16 @@
       "fecha": "hace 8 m"
     },
     {
-      "id": "BnLsYCfQqEw",
-      "titulo": "José Manuel Restrepo cree en Dios, el diablo, el cielo y el infierno: esto dijo",
-      "canal": "Vanessa De La Torre",
+      "id": "SwsdVK8vY2w",
+      "titulo": "Entrevista con José Manuel Restrepo, fórmula vicepresidencial del candidato Abelardo De la Espriella",
+      "canal": "EL HERALDO",
       "fecha": "hace 6 m"
+    },
+    {
+      "id": "TZe66xuoFkA",
+      "titulo": "Su faceta más personal: José Manuel Restrepo revela cómo ayuda a salvar parejas en crisis",
+      "canal": "Acento Colombia",
+      "fecha": "hace 5 m"
     },
     {
       "id": "nbYtWeEI9Ic",
@@ -188,10 +176,34 @@
       "fecha": "hace 5 m"
     },
     {
-      "id": "TZe66xuoFkA",
-      "titulo": "Su faceta más personal: José Manuel Restrepo revela cómo ayuda a salvar parejas en crisis",
-      "canal": "Acento Colombia",
-      "fecha": "hace 5 m"
+      "id": "ZtQJ6hlGQaY",
+      "titulo": "Discurso del vicepresidente José Manuel Restrepo en el cóctel de fin de año ",
+      "canal": "Instituto de Ciencia Política Hernán Echavarría Olózaga",
+      "fecha": "hace 8 días"
+    },
+    {
+      "id": "r3NtPFgXI5o",
+      "titulo": "De La Espriella NO viaja a cumbre de TRUMP en Miami: envía a José Manuel Restrepo",
+      "canal": "RED MÁS Noticias",
+      "fecha": "hace 4 días"
+    },
+    {
+      "id": "rwlgoq0aOBw",
+      "titulo": "Impuesto a gasolina y ACPM que quiere imponer Petro, atraería unos sobrecostos: José Manuel Restrepo",
+      "canal": "Nos Cogió La Noche Noticias",
+      "fecha": "hace 1 a"
+    },
+    {
+      "id": "lqtByMEoOzI",
+      "titulo": "José Manuel Restrepo, vicepresidente de De la Espriella, habla en MiOriente",
+      "canal": "MiOriente",
+      "fecha": "Transmitido hace 6 m"
+    },
+    {
+      "id": "BnLsYCfQqEw",
+      "titulo": "José Manuel Restrepo cree en Dios, el diablo, el cielo y el infierno: esto dijo",
+      "canal": "Vanessa De La Torre",
+      "fecha": "hace 6 m"
     },
     {
       "id": "ITyTqOGRR70",
@@ -210,12 +222,6 @@
       "titulo": "José Manuel Restrepo, nuevo VICEPRESIDENTE de Colombia",
       "canal": "RevistaSemana",
       "fecha": "hace 6 m"
-    },
-    {
-      "id": "VnmeerLh1HQ",
-      "titulo": "Intervención del Vicepresidente de Colombia, José Manuel Restrepo, ante la ONU",
-      "canal": "Presidencia de la República - Colombia",
-      "fecha": "Transmitido hace 3 m"
     },
     {
       "id": "4LDDpDcTpm8",
@@ -354,12 +360,6 @@
       "titulo": "Revive la entrevista con José Manuel Restrepo y conoce más de este candidato a la vicepresidencia",
       "canal": "Portal de Opinión",
       "fecha": "hace 8 m"
-    },
-    {
-      "id": "0P123d2xoY8",
-      "titulo": "¡Firme por la Patria! El emotivo recibimiento al vicepresidente José Manuel Restrepo",
-      "canal": "Canta Vallenato",
-      "fecha": "hace 1 día"
     }
   ]
 }
