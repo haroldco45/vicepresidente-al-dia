@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T22:04:40.510Z",
+  "actualizado": "2026-12-28T02:17:51.446Z",
   "items": [
     {
       "id": "8jX-zFfEdJw",
@@ -20,16 +20,16 @@
       "fecha": "hace 3 m"
     },
     {
-      "id": "HppmQJbtJfc",
-      "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
-      "canal": "RED MÁS Noticias",
-      "fecha": "hace 3 m"
-    },
-    {
       "id": "hsfXLTWi_i8",
       "titulo": "Llegamos a Presidencia con varios terremotos: el de Chocó y lo que dejó Petro: José Manuel Restrepo",
       "canal": "Nos Cogió La Noche Noticias",
       "fecha": "hace 6 días"
+    },
+    {
+      "id": "HppmQJbtJfc",
+      "titulo": "“Este es el vicepresidente de ‘El Tigre’”: así se presenta José Manuel Restrepo ante Donald Trump",
+      "canal": "RED MÁS Noticias",
+      "fecha": "hace 3 m"
     },
     {
       "id": "jNc_abw8LIQ",
@@ -44,16 +44,16 @@
       "fecha": "hace 5 m"
     },
     {
+      "id": "U6Xy_lK5GNk",
+      "titulo": "El remate de la tributaria expuso el declive del protagonismo de Restrepo - DLR",
+      "canal": "La Silla Vacía",
+      "fecha": "hace 5 días"
+    },
+    {
       "id": "B9gJ4BFS9-E",
       "titulo": "De La Espriella presenta a José Manuel Restrepo, su vicepresidente, y lo compara con Marco Rubio",
       "canal": "Abelardo De La Espriella",
       "fecha": "hace 9 m"
-    },
-    {
-      "id": "U6Xy_lK5GNk",
-      "titulo": "El remate de la tributaria expuso el declive del protagonismo de Restrepo - DLR",
-      "canal": "La Silla Vacía",
-      "fecha": "hace 4 días"
     },
     {
       "id": "34NrQk4XV5M",
@@ -104,10 +104,10 @@
       "fecha": "Transmitido hace 9 m"
     },
     {
-      "id": "X-qzPWgABF8",
-      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
-      "canal": "Por la Derecha",
-      "fecha": "hace 2 sem."
+      "id": "ZtQJ6hlGQaY",
+      "titulo": "Discurso del vicepresidente José Manuel Restrepo en el cóctel de fin de año ",
+      "canal": "Instituto de Ciencia Política Hernán Echavarría Olózaga",
+      "fecha": "hace 9 días"
     },
     {
       "id": "FykEGzC0ayA",
@@ -116,10 +116,10 @@
       "fecha": "hace 7 m"
     },
     {
-      "id": "w9NLZv2-ke8",
-      "titulo": "Vicepresidente José Manuel Restrepo reduce 73 % el gasto mensual en personal de la Vicepresidencia.",
-      "canal": "Portal de Opinión",
-      "fecha": "hace 2 m"
+      "id": "cy38u-DHcfU",
+      "titulo": "José Manuel Restrepo, el exministro y académico que busca la Vicepresidencia de Colombia",
+      "canal": "FRANCE 24 Español",
+      "fecha": "hace 7 m"
     },
     {
       "id": "PBxGzmsx2UU",
@@ -134,6 +134,60 @@
       "fecha": "hace 2 días"
     },
     {
+      "id": "JV62LygsDds",
+      "titulo": "Abelardo de la Espriella y José Manuel Restrepo| Desnúdate con Eva Rey",
+      "canal": "Desnúdate con Eva",
+      "fecha": "hace 8 m"
+    },
+    {
+      "id": "qMkNarKyBws",
+      "titulo": "Le ofrecí ayuda y la rechazó: José Manuel Restrepo y el dolor de no poder salvar a su padre",
+      "canal": "Vanessa De La Torre",
+      "fecha": "hace 6 m"
+    },
+    {
+      "id": "TZe66xuoFkA",
+      "titulo": "Su faceta más personal: José Manuel Restrepo revela cómo ayuda a salvar parejas en crisis",
+      "canal": "Acento Colombia",
+      "fecha": "hace 5 m"
+    },
+    {
+      "id": "SwsdVK8vY2w",
+      "titulo": "Entrevista con José Manuel Restrepo, fórmula vicepresidencial del candidato Abelardo De la Espriella",
+      "canal": "EL HERALDO",
+      "fecha": "hace 6 m"
+    },
+    {
+      "id": "X-qzPWgABF8",
+      "titulo": "El Video del Vicepresidente Restrepo que Petro NO quiere que Veas",
+      "canal": "Por la Derecha",
+      "fecha": "hace 2 sem."
+    },
+    {
+      "id": "KvO03nPCzC8",
+      "titulo": "Entrevista especial a la fórmula presidencial de Abelardo De La Espriella y José Manuel Restrepo",
+      "canal": "RED MÁS Noticias",
+      "fecha": "hace 9 m"
+    },
+    {
+      "id": "2kSCULlnw4Y",
+      "titulo": "El vicepresidente da consejería a las parejas. José Manuel Restrepo",
+      "canal": "La Opinión Cúcuta",
+      "fecha": "hace 5 m"
+    },
+    {
+      "id": "nbYtWeEI9Ic",
+      "titulo": "La otra faceta del vicepresidente: Restrepo revela cómo desde hace años ayuda a parejas en crisis",
+      "canal": "Blu Radio",
+      "fecha": "hace 5 m"
+    },
+    {
+      "id": "w9NLZv2-ke8",
+      "titulo": "Vicepresidente José Manuel Restrepo reduce 73 % el gasto mensual en personal de la Vicepresidencia.",
+      "canal": "Portal de Opinión",
+      "fecha": "hace 2 m"
+    },
+    {
       "id": "lqtByMEoOzI",
       "titulo": "José Manuel Restrepo, vicepresidente de De la Espriella, habla en MiOriente",
       "canal": "MiOriente",
@@ -144,18 +198,6 @@
       "titulo": "José Manuel Restrepo cree en Dios, el diablo, el cielo y el infierno: esto dijo",
       "canal": "Vanessa De La Torre",
       "fecha": "hace 7 m"
-    },
-    {
-      "id": "SwsdVK8vY2w",
-      "titulo": "Entrevista con José Manuel Restrepo, fórmula vicepresidencial del candidato Abelardo De la Espriella",
-      "canal": "EL HERALDO",
-      "fecha": "hace 6 m"
-    },
-    {
-      "id": "JV62LygsDds",
-      "titulo": "Abelardo de la Espriella y José Manuel Restrepo| Desnúdate con Eva Rey",
-      "canal": "Desnúdate con Eva",
-      "fecha": "hace 8 m"
     },
     {
       "id": "NiQwwI2Cjo0",
@@ -170,28 +212,10 @@
       "fecha": "hace 1 a"
     },
     {
-      "id": "TZe66xuoFkA",
-      "titulo": "Su faceta más personal: José Manuel Restrepo revela cómo ayuda a salvar parejas en crisis",
-      "canal": "Acento Colombia",
-      "fecha": "hace 5 m"
-    },
-    {
-      "id": "2kSCULlnw4Y",
-      "titulo": "El vicepresidente da consejería a las parejas. José Manuel Restrepo",
-      "canal": "La Opinión Cúcuta",
-      "fecha": "hace 5 m"
-    },
-    {
       "id": "eZTHYzuFheY",
       "titulo": "José Manuel Restrepo habla de diversidad, subsidios y seguridad: \"No somos extremistas\"",
       "canal": "Noticias RCN",
       "fecha": "hace 6 m"
-    },
-    {
-      "id": "nbYtWeEI9Ic",
-      "titulo": "La otra faceta del vicepresidente: Restrepo revela cómo desde hace años ayuda a parejas en crisis",
-      "canal": "Blu Radio",
-      "fecha": "hace 5 m"
     },
     {
       "id": "ITyTqOGRR70",
@@ -224,12 +248,6 @@
       "fecha": "hace 4 m"
     },
     {
-      "id": "cy38u-DHcfU",
-      "titulo": "José Manuel Restrepo, el exministro y académico que busca la Vicepresidencia de Colombia",
-      "canal": "FRANCE 24 Español",
-      "fecha": "hace 7 m"
-    },
-    {
       "id": "BlExglUm36Q",
       "titulo": "Perfil de José Manuel Restrepo, el vicepresidente de Abelardo de la Espriella: historia de vida",
       "canal": "Noticias Caracol",
@@ -239,12 +257,6 @@
       "id": "4inZD4Dd2HU",
       "titulo": "\"Ecopetrol necesita un ajuste tan fuerte que va a requerir mucho tiempo\": José Manuel Restrepo",
       "canal": "LA FM Colombia",
-      "fecha": "hace 9 m"
-    },
-    {
-      "id": "KvO03nPCzC8",
-      "titulo": "Entrevista especial a la fórmula presidencial de Abelardo De La Espriella y José Manuel Restrepo",
-      "canal": "RED MÁS Noticias",
       "fecha": "hace 9 m"
     },
     {
@@ -258,12 +270,6 @@
       "titulo": "\"No existen recursos para financiar el programa Adulto Mayor\": José Manuel Restrepo",
       "canal": "Diario Digital LARAZONCO",
       "fecha": "hace 4 m"
-    },
-    {
-      "id": "qMkNarKyBws",
-      "titulo": "Le ofrecí ayuda y la rechazó: José Manuel Restrepo y el dolor de no poder salvar a su padre",
-      "canal": "Vanessa De La Torre",
-      "fecha": "hace 6 m"
     },
     {
       "id": "VnmeerLh1HQ",
@@ -282,12 +288,6 @@
       "titulo": "José Manuel Restrepo analiza la ley de rescate fiscal y el futuro de Colombia | Canal 1 Noticias",
       "canal": "Canal 1",
       "fecha": "hace 4 días"
-    },
-    {
-      "id": "ZtQJ6hlGQaY",
-      "titulo": "Discurso del vicepresidente José Manuel Restrepo en el cóctel de fin de año ",
-      "canal": "Instituto de Ciencia Política Hernán Echavarría Olózaga",
-      "fecha": "hace 8 días"
     },
     {
       "id": "r3NtPFgXI5o",
